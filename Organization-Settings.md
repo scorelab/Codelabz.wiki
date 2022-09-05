@@ -3,7 +3,7 @@
 ### Component Path
 ``` src\components\Organization\index.js ```
 
-## Use
+### Use
 Used to Edit/Update the Organization Information.
 
 
