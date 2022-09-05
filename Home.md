@@ -6,6 +6,19 @@ CodeLabz is a platform where the users can engage with online tutorials and the 
 
 ![image](https://user-images.githubusercontent.com/80961448/188461173-cc14dcb8-c9d2-4020-b3fa-d68d3ff411be.png)
 
+### user_profile
+
+  ![image](https://user-images.githubusercontent.com/80961448/188497256-8e5dba13-3a1e-4117-9ddf-8e0a5524e7cc.png)
+
+   - My tutorial
+   - Organisation 
+   - My Profile
+   - Logout
+   
+
+
+
+
 ### Menu_Items
 1. **Home**   
 
@@ -41,7 +54,7 @@ CodeLabz is a platform where the users can engage with online tutorials and the 
   
    Redirectes to the tutorial created if exist any for the particular user.
 
+    
 
-   
 
 
